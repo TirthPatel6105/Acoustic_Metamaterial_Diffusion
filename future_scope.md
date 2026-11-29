@@ -1,0 +1,8 @@
+- Validate candidate geometries with a full FEM solver such as FEniCS or COMSOL.
+- Increase unit-cell resolution or extend the design to three dimensions.
+- Condition generation on transmission loss or a full frequency response.
+- Train on topology-optimization outputs as well as random geometries.
+- Explore latent diffusion or a diffusion transformer for larger design spaces.
+- Add gradient-based guidance from a differentiable acoustic solver.
+- Enforce manufacturability and minimum-feature-size constraints.
+- Validate fabricated 3D-printed samples experimentally.
